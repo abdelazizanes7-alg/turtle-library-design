@@ -1,0 +1,14 @@
+import turtle as t
+
+t.colormode(255)
+t.speed(0)
+t.hideturtle()
+t.bgcolor("black")
+t.pensize(2)
+
+for i in range (200):
+    t.pencolor((i*5)%255,(i*3)%255,(i*7)%255)
+    t.forward(i*2)
+    t.right(91)
+
+t.done()
